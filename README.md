@@ -9,6 +9,10 @@
 ## Paper
 Zhengqiu Zhu, Bin Chen, Genserik Reniers, Laobing Zhang, Sihang Qiu, Xiaogang Qiu. "Playing Chemical Plant Environmental Protection Games with Historical Monitoring Data." *International Journal of Environmental Research and Public Health* 2017, 14(10), 1155. DOI: [10.3390/ijerph14101155](https://doi.org/10.3390/ijerph14101155). Europe PMC: [PMC5664656](https://europepmc.org/article/PMC/PMC5664656).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table or Dataset
 Appendix A gives, for 23 chemical plants, the parameters of the practical case study (Table A2, "Related parameters used in practical case study for solving CPEPs.") and the plants' prior probabilities (Table A3, "Prior probabilities of different chemical plants."), with an integer *Infraction Number* per plant. The values feed a Bayesian Stackelberg game solved with DOBSS (Tables 9, 10, A4). `tables_A2_A3.csv` transcribes both tables with the paper's column names; `table_A4.csv` transcribes Table A4.
 
@@ -154,7 +158,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Acknowledgments). "This study is supported by National Key Research & Development (R&D) Plan under Grant No. 2017YFC0803300 and the National Natural Science Foundation of China under Grant Nos. 71673292, 61503402 and Guangdong Key Laboratory for Big Data Analysis and Simulation of Public Opinion."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
